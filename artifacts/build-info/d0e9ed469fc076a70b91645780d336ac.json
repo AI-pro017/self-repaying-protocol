@@ -1,5 +1,5 @@
 {
-  "id": "8eb1838fac7ac01f18dbd066a9197de2",
+  "id": "d0e9ed469fc076a70b91645780d336ac",
   "_format": "hh-sol-build-info-1",
   "solcVersion": "0.8.11",
   "solcLongVersion": "0.8.11+commit.d7f03943",
@@ -35,7 +35,8 @@
       },
       "metadata": {
         "useLiteralContent": true
-      }
+      },
+      "libraries": {}
     }
   },
   "output": {
